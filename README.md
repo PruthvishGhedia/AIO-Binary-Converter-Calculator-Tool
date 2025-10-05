@@ -88,8 +88,8 @@ binary-converter-web/
 
 **1. Clone the Repository**
 ```bash
-git clone https://github.com/yourusername/binary-converter-web.git
-cd binary-converter-web
+git clone https://github.com/PruthvishGhedia/AIO-Binary-Converter-Calculator-Tool.git
+cd AIO-Binary-Converter-Calculator-Tool
 ```
 
 **2. Install Dependencies**
@@ -402,8 +402,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support & Resources
 
 - 📖 **Documentation:** [START_HERE.md](START_HERE.md)
-- 🐛 **Issues:** [GitHub Issues](https://github.com/yourusername/binary-converter-web/issues)
-- 💬 **Discussions:** [GitHub Discussions](https://github.com/yourusername/binary-converter-web/discussions)
+- 🐛 **Issues:** [GitHub Issues](https://github.com/PruthvishGhedia/AIO-Binary-Converter-Calculator-Tool/issues)
+- 💬 **Discussions:** [GitHub Discussions](https://github.com/PruthvishGhedia/AIO-Binary-Converter-Calculator-Tool/discussions)
 
 ---
 
@@ -413,6 +413,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ⭐ Star this repo if you found it helpful!
 
-[Report Bug](https://github.com/yourusername/binary-converter-web/issues) • [Request Feature](https://github.com/yourusername/binary-converter-web/issues)
+[Report Bug](https://github.com/PruthvishGhedia/AIO-Binary-Converter-Calculator-Tool/issues) • [Request Feature](https://github.com/PruthvishGhedia/AIO-Binary-Converter-Calculator-Tool/issues)
 
 </div>

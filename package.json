@@ -23,7 +23,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/binary-converter-web.git"
+    "url": "https://github.com/PruthvishGhedia/AIO-Binary-Converter-Calculator-Tool.git"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
