@@ -1,0 +1,31 @@
+{
+  "name": "binary-converter-web",
+  "version": "1.0.0",
+  "description": "All-in-One Binary Converter - Full-stack web application for binary number system operations",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm start\" \"cd frontend && npm run dev\"",
+    "build": "cd frontend && npm run build",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [
+    "binary",
+    "converter",
+    "calculator",
+    "educational",
+    "react",
+    "express",
+    "full-stack"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/binary-converter-web.git"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

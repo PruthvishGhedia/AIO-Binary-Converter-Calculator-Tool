@@ -1,0 +1,96 @@
+📁 All-in-One Binary Converter - Project Structure
+═══════════════════════════════════════════════════════════════
+
+aio/
+│
+├── 📄 README.md                    # Complete project documentation
+├── 📄 QUICKSTART.md                # 3-minute setup guide
+├── 📄 DEPLOYMENT.md                # Ubuntu deployment instructions
+├── 📄 PROJECT_OVERVIEW.md          # Architecture & specifications
+├── 📄 STRUCTURE.txt                # This file
+├── 📄 LICENSE                      # MIT License
+├── 📄 .gitignore                   # Git ignore rules
+├── 📄 start-dev.bat                # Windows dev startup script
+│
+├── 📁 backend/                     # Node.js + Express API
+│   ├── 📄 server.js                # Main Express server
+│   ├── 📄 package.json             # Backend dependencies
+│   ├── 📄 .env.example             # Environment variables template
+│   │
+│   └── 📁 routes/                  # API route handlers
+│       ├── 📄 convert.js           # Binary-to-Decimal conversion
+│       └── 📄 calculate.js         # Addition & Subtraction
+│
+└── 📁 frontend/                    # React + Vite app
+    ├── 📄 index.html               # HTML entry point
+    ├── 📄 package.json             # Frontend dependencies
+    ├── 📄 vite.config.js           # Vite configuration
+    ├── 📄 tailwind.config.js       # TailwindCSS config
+    ├── 📄 postcss.config.js        # PostCSS config
+    ├── 📄 .eslintrc.cjs            # ESLint rules
+    │
+    └── 📁 src/                     # React source code
+        ├── 📄 main.jsx             # React entry point
+        ├── 📄 App.jsx              # Root component with routing
+        ├── 📄 index.css            # Global styles + Tailwind
+        │
+        ├── 📁 pages/               # Route pages
+        │   ├── 📄 Dashboard.jsx    # Home page (/)
+        │   ├── 📄 Convert.jsx      # Binary-to-Decimal (/convert)
+        │   └── 📄 Calculate.jsx    # Calculator (/calculate)
+        │
+        └── 📁 components/          # Reusable components
+            ├── 📄 Layout.jsx       # Header, nav, footer wrapper
+            ├── 📄 Card.jsx         # Feature card component
+            ├── 📄 Input.jsx        # Styled input with validation
+            ├── 📄 Button.jsx       # Neon-styled button
+            └── 📄 ResultBox.jsx    # Result display with steps
+
+═══════════════════════════════════════════════════════════════
+
+📊 File Count Summary:
+─────────────────────
+Root Files:        8
+Backend Files:     4
+Frontend Files:    15
+─────────────────────
+Total:            27 files
+
+═══════════════════════════════════════════════════════════════
+
+🎯 Key Directories:
+─────────────────────
+
+📁 backend/routes/
+  → API endpoint handlers
+  → convert.js: Binary-to-Decimal conversion logic
+  → calculate.js: Addition & Subtraction logic
+
+📁 frontend/src/pages/
+  → React Router pages
+  → Dashboard: Landing page with feature cards
+  → Convert: Binary-to-Decimal converter interface
+  → Calculate: Addition/Subtraction calculator
+
+📁 frontend/src/components/
+  → Reusable UI components
+  → Layout: Consistent header/nav/footer
+  → Card, Input, Button, ResultBox: Styled components
+
+═══════════════════════════════════════════════════════════════
+
+🚀 Quick Commands:
+─────────────────────
+
+Install Dependencies:
+  cd backend && npm install
+  cd frontend && npm install
+
+Start Development:
+  Backend:  cd backend && npm start
+  Frontend: cd frontend && npm run dev
+
+Build for Production:
+  cd frontend && npm run build
+
+═══════════════════════════════════════════════════════════════
